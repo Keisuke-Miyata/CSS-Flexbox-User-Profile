@@ -1,0 +1,262 @@
+body {
+    background-color: #F5D3C4;
+    color: gray;
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-container {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 320px;
+    height: 400px;
+    margin: 30px auto;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: white;
+}
+
+.profile__picture__background {
+    position: absolute;
+    width: 320px;
+    height: 13.5%;
+    background-color: yellow;
+    z-index: 0;
+    border: 2px solid black;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.profile__picture {
+    padding-top: 2rem;
+    z-index: 1;
+}
+
+.profile__picture img {
+    width: 120px;
+    height: 120px;
+    background-size: cover;
+    border-radius: 50%;
+    border: 2px solid black;
+}
+
+.profile__content {
+    text-align: center;
+}
+
+.profile__content h4 {
+    color: black;
+    font-size: 1.5rem;
+    margin: 3px 0 8px;
+}
+
+.profile__content h5 {
+    margin-top: 0;
+    letter-spacing: 2px;
+}
+
+.profile__socials {
+    list-style: none;
+    display: flex;
+    width: 80%;
+    gap: 5px;
+    justify-content: center;
+    padding: 0;
+    margin: 0 0 20px;
+}
+
+.profile__socials li {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    padding-right: 10px;
+    padding-left: 10px;
+    text-align: center;
+    width: 50px;
+    justify-content: center;
+}
+
+.profile__socials a {
+    display: flex;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    text-decoration: none;
+    border: 1px solid black;
+    transition:
+        background-color 0.5s ease;
+}
+
+.profile__socials a:hover {
+    background-color: #333;
+    color: #fff;
+}
+
+.profile__socials a.facebook:hover {
+    background-color: #3b5998;
+}
+
+.profile__socials a.github:hover {
+    background-color: #24292e;
+}
+
+.profile__socials a.twitter:hover {
+    background-color: #000000;
+}
+
+.profile__socials {
+    display: flex;
+}
+
+.profile__socials button {
+    display: flex;
+}
+
+.profile__contacts {
+    display: flex;
+    gap: 2rem;
+}
+
+
+
+.send-button {
+    font-family: inherit;
+    font-size: 16px;
+    background: royalblue;
+    color: white;
+    padding: 0.5em 1em;
+    padding-left: 0.9em;
+    display: flex;
+    align-items: center;
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all 0.2s;
+    cursor: pointer;
+}
+
+button .send-message {
+    display: block;
+    margin-left: 0.3em;
+    transition: all 0.3s ease-in-out;
+}
+
+button svg {
+    display: block;
+    transform-origin: center center;
+    transition: transform 0.3s ease-in-out;
+}
+
+button:hover .svg-wrapper {
+    animation: fly-1 0.6s ease-in-out infinite alternate;
+}
+
+button:hover svg {
+    transform: translateX(1.2em) rotate(45deg) scale(1.1);
+}
+
+button:hover span {
+    transform: translateX(5em);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+@keyframes fly-1 {
+    from {
+        transform: translateY(0.1em);
+    }
+
+    to {
+        transform: translateY(-0.1em);
+    }
+}
+
+
+
+
+.button-like {
+    border: 2px solid #8a8a8a;
+    background-color: transparent;
+    text-decoration: none;
+    padding: 1rem;
+    position: relative;
+    vertical-align: middle;
+    text-align: center;
+    display: inline-block;
+    border-radius: 20px;
+    color: #8a8a8a;
+    font-size: 16px;
+    transition: all ease 0.4s;
+}
+
+.button-like span {
+    margin-left: 0.5rem;
+}
+
+.button-like .fa,
+.button-like span {
+    transition: all ease 0.4s;
+}
+
+.button-like:focus {
+    background-color: transparent;
+}
+
+.button-like:focus .fa,
+.button-like:focus span {
+    color: #8a8a8a;
+}
+
+.button-like:hover {
+    border-color: #cc4b37;
+    background-color: transparent;
+}
+
+.button-like:hover .fa,
+.button-like:hover span {
+    color: #cc4b37;
+}
+
+.liked {
+    background-color: #cc4b37;
+    border-color: #cc4b37;
+}
+
+.liked .fa,
+.liked span {
+    color: #fefefe;
+}
+
+.liked:focus {
+    background-color: #cc4b37;
+}
+
+.liked:focus .fa,
+.liked:focus span {
+    color: #fefefe;
+}
+
+.liked:hover {
+    background-color: #cc4b37;
+    border-color: #cc4b37;
+}
+
+.liked:hover .fa,
+.liked:hover span {
+    color: #fefefe;
+}
